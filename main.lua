@@ -1,1 +1,401 @@
---[[ v1.0.0 https://wearedevs.net/obfuscator ]] return(function(...)local V={"A_W42B","APUJFY\\TWFb$r7","ALGCl";"An-N2!)EL0$4Pc;Ugn*Cb9_eKQdQ;WuENL[;?R02m_N(`";"A9RO(EkThZ$FC8T<tgopIU!";"Ank";"A:(?MY","AWo?b%MZ>","AUZs>ttXH(","AaO<uV2?L%=ee$";"Ad5l%paEi@BLb:ojqc^i.p:P%gf]OM","A$:&Y8HRr";"AWUKX\'I)X";"A`-V=nj.O4:89u","Aq\"WXC";"AAT,b";"A4\\Qt15ssAdLHR&5";"Am+*KK\\WD5s7QZ=j\'<","A)+6;ur4N";"A,^3r^[F\\Sh","AXl<ti";"A*kuX8";"AecPas","A\'7sn<","AA!%lRD<j_";"AEoUFM^p&n.L=XWQd\"(N^G%","Ak9onro8tAG/re";"AN>nu4pu","AcM%1a9.D\'(";"A%Rc1WG%";"A6ZAu";"ADiC_fmM`","Amq\\o7-Xp#\\[js","Aah^1bCc>";"A>sX%sBhY0(kSG-A7QHj*6JTf7,mG";"ATNDdaaE7Gd+J1K*PfY","AT*=dlOhV_pl]Z","A1Od^YRnMYMs&C";"AgFfAE9.G2","AqDQBj";"AijTH>1V+&%";"A%Z0[=","AWtp=`","AGS]6h-ECM,U5>";"ALb#K^";"AD).3t","AgQ9jP";"Ap!Z?Udf0\\","A3HuX","AarMor.&h","AIc8J^,T4a_gFpQORV)6G";"AlFePG";"ABRj_?3G7h:`L*X","At>:B\"tS%`fCiJ_$LEClo/<i`JfYg","A]P\"Q","AZ#3lU9Irb";"AeURSFtOOPN$G3XN";"A9F%+=/$et";"Ag4Rhi-cqT!(g=O\"","A:3@4Mf\'S","A.7=l5C/lqHNdS";"Ar(!/_AANaVsCi","A7J7)tSd$$","AhE@\"";"AcAQ(q(Fk8o\'3lN0F0BMc??5#S$JW^G?17";"AFEh3qB\\7j,7sN<<tP4HE","AjsD-WV0*=WjYRs:Ch";"Ae]1=\"`n_+@\'la>G\\r","AN:A;fojH","Aou\"dp","ABBlRcai=f=i?ZUi","A[8F]6";"AJ$BNA\'EJN4";"A2f\'-9(2Ys%","A`ii";"A7]a!(k\"j","A&]HP";"A^Ilhc","Aci`Vj(oV*";"AW@9*$k*dPggY^";"Aju1^ek%deH","ALruI","A*_(um";"A?0N&lXC_k:","A#?-3:\'@Y\")","A6*9<<to>.tL`cqE&He\\";"A#ds``","A!6[pY%`r>AF]B^j";"AR5Zc";"A*\'2r6","AW:ui\'9=;f3jN+","A#A<DV-906","A\'XFRN","ADfVV\"`9","A]krp","ANKA@","A)QKbIAb","A%Rcm,","A+O`P";"Alp(F4JEifi9NL>kd65==,HQrQ!_c","A0bdS$";"Ao=\'tJm?b2i";"AiIe!!JH-TP\\+I","Ac;5V@","AAG&_n\'EA%EnpX*%","AHc2Y+!\'S";"A=73mj";"A!RmuH7&L)C)Gg[J<4\'?K\\*";"AhCup";"A3%B@-PJTGnr@`gXl1Ap!)L4L1/56","A+18Z";"A:EiqLA]&@Y-gf";"AO)_HlFN$","AL66!";"A6/_:#fMJ","ABQprYFb(+1HDQf@i$nG!";"AD%V+";"AjVJaRAt-";"AHpsCJ>toD";"AedK!WZYFihnV","A(%hU%#GAC\"%K\'","AN^K(S_\"R";"A:S\"K!*uoIh=k";"Am:t]H+V";"AP2dl6@lD<sA79#RZaG","Ar.0^#UEa#","A`-Vh\"q_<mjG^p";"A\\#($i";"ArF\"`cZK.","ASMgYKd=MfTU^6T$";"A4dYtQ9F#:)jSX";"A,;bJh03KG/^=$D3W.e)uG_.mrk)j)","A$m;iESZ6[FkWGtu0*T2::=%-\\q)g?q6;iO\\UW])bQ[Q$U","A/n(m","A]TD.o9gs3Eija86G\\,%f","A[S,gJ";"ABJrm-";"AG2esV";"AK2\'#bTekmg!q3./im?E6B21JhOaV","AcNmU3","A31d>!K3/0Bt+t$L(>","A\"pM=GGU`)","Ai\'8Lb","ACD";"AV:`KDl)JkJVh\'";"A%RcEiS/9b";"AWs&&r54a04tH\\g\\=#``6";"AG.Tr","Ak:)9";"A[B%E<","AjbqNSn2/e2`(_?acBEbet5^_1_Y$dD(&DT2Wf&VU*?b%46EX";"AN-2b";"Ao/LO","A&j[fC","AR*NM]","AaDRI","A3u-Du7.URj+u$m;%Zns";"A$a.G!lV\'","AK^!Cp<%VcZUGZ";"AZuWcnmmK";"Ad&[TD=MVN:";"A(uNk4*n8jg(:4A&HN;h";"A%T+&C)W#8=","AZ\\PYEr?`r3Qh2,";"A,&W$";"A>nE5","AY55-";"Aj-T>!","A=)5$A","Au\\@M3B(EGENKpeA[jhJ";"Aq>3i51J";"A](S@","Ae\'^7h\\-\"1F?-5$`-_,T";"AUKQQ5","A?Zk9_\"gqF\"P8","A=*F_`","A\"\\:AM\"0mB","A1o#0q3J2l?";"ACgC>J/58";"A+gePcf*";"AGlu2";"Ak4@o(ZS","ASi:a","ALiUdG[H*lEeLM","Apg)5iJY";"Aj-T-^Aa29\"GU5@/";"AZZIkb","A4!m\'","AQOc@";"Ao>S3WXb^9%7i_","A>@rP","Ad8K_:gq[6","APgN]8*5WgpS!","A/?>*D$pD?42\"Jg_<Fn>$W_Q\\\"s],","A\'q+8=!@qiam]8I","Als-VZ\\G-A6`s9XY";"Alr%T";"Ao#G\\";"AA`!D9Gbq=H:4W%d/s\"","AWe!&2Ug[!j\'rDfbRqOC";"A>adahdZi7","ARJOq(";"AGNmf.rD","A03t#e!*BK4kgc","ArEN&[","A?;BTI6_\\";"AW<),G";"AYcBL","Ao]Y-C0B1Kt`er[]]+NsN#9","AXROT,e/M_i","AA3XIC<+[";"AgAEb#c^s_@G/nMZ","A.35Wni7Do3";"A(Z2i7h,3WD-a@#58P.)%IQdIuW0;\'&eD","AnX@7/[B5:487`0","A!A$\'&s\'#_","Au(.g2";"Ag&a7HgVA";"AYpW1nBn-k02d4NYo7p7","A/HR^3a$q8","AVh]Z^";"AZ(dQF\\$SAU","AWF5(`ampr9[M_t";"A\\^8RRPG?Jqo(jWc";"A*$POT";"A)2`$$L%M\"";"Aq6Q3";"A?o:i`M\"T\'2","A)58!3W8/$N\"1XB-7(h","A.0dF&oK92";"AASij`Lu*";"AERn0&sV!!F";"AWHO\\@";"A\\MuHPl@![2/8csa","AGo/YTt3l;tm2c";"A$7>$Ag\\tNE%$E","AIG48";"A<WDH+hr67";"AqG:F\'DirD#","A\'Tg%3","A#FDnSQ=)Ok4qi","ANTWggnG>IWjp\\","Ae)<,V\\hd.a/@","AqH8(4LmK9Q,S";"AW$%;";"Ar57XAWYe-0","AP3\'ifa7F\"q9<";"A5X7R^i2M","A@iK#(2+4lMH\"#";"Af6k;f*:?5[i-W","A/AI7i";"AD=3!k";"AaAr(:[J","A#Oa7&m.Ru","A$%!id*EW\"qA8cVum2;&";"A3B$h2RP1oCOTQ]Q)6Ybl","A7J>0aq`i";"AP$<mE\'2M)","AG2\"Il","A:o3F","AJ(k=o","Ah]_:`2tHLSQ?O7]","A\"5\\YlKcW<E";"ADcc]i8:","AUre2/","A/:DN";"AAuaok4S$9X","ASGm\'QBK","A3+;tptlfU","A.3u4qE0M`L]L@j5MWQ@9","Am&D[b\'j7%e<&G7H`\\+n&EZ?(]>#>HV-8kh(u976LDG?R,WH!Mt+$k-V&%Pr%Ba,","AOA\\j","AF2Jl";"AYa-L=C$1_@7ts";"A7rQ,fcnDg=1LZl1ME&-^","A.eS&\"/Qa!","A9)9t";"A]g\'_";"AdV;\"EHQ\"";"A[r@iZ";"A`^d^W7QlOoC>*%5`uB","AuX@_!-NKQ_W/?";"A]PB,=fqKm!17?PX^`&.df*";"A`P)Kef.J","A=E3%(+WebSr*U^u:jZ\"","ASP\\N7\'F]NEm55?^","AhE<6pe82-=4[\"+AuLG6Pc$";"A$pPK-ZC9\\@8-A";"AAstEPo3g0";"ATR_.";"A,e!-","AL7EK9S/\\@Bq%^-a","A!1Hm";"AWedhcp3?H/g$";"AgjT","A_QaKU\\AlP]2V?","A/3>kqmVo10Vi:UFgVY";"AA4g\"!";"AZc8ZE";"A\\#($i/knV/\'8Geo";"AY?Ma](4gjl","A0Go]a";"ATriglV?*J@u=","A>SkS1u<ekAucG";"Adj>_m/$","AgRnT(";"ACQ:K%566","A!\'43O3El(_s%4]3","ASN-_gsU^5rhe(ma","A]+\"/tCR]","AEJ","AKMTs","A!G5.G@_u8X";"A-:h\'.qc!SVZT^\"Ea=M+$N\'E`gp6h";"AK9#+U";"A1r:Y6V?+0H";"A\"!;o_^Ge7*1N%oY","A?)hWAqUurq","AHm7LUsDm,";"AnAbT`1b","A/Y-DWRsfWH,cDp8gY\\c","AtM5P#Ql!%";"AY3H$Y2q_]c\'U9","AE1l6K3\\NPWm*u";"AutF$]k\'8?j";"A`i?";"ASrGNCDk","A+GV`","A+\"-.<#5N)8nMXK=_1.^^j\'","A.\"be)ViR\\6CEf$#eh";"AeXQl`js?#?\')PM4","AgkKO;DSE4\"Dp]7\'`co","Ag.1gu";"Al[;+a";"AI#?Ic?Obo*6ghY_*lDk[Qc:CGIO0eW","AK[\"+0fD`=","A192ePME<sU","Arf#s8>&;4H","Ac6d!b&rEA+4h1&Y=--","ADU@M01kg";"Atog]>p:_0jg5T\'o%t>&sI%ZS\'kLrDV3649l@]^N(?9Mo","A\"5Q8MOq7?E","AU41(9";"Ag.@JnUfE?m","Aq`SkHSa";"A%Rc?9q`\'e6g1$r";"A7;]q9D!7X";"Ah.@P6H,]","Ag8\\s","AViF![G$dr";"AOL,@\\S_:s]O=","Ao-?B","A(KT%i!j0\\j9\"e","A&-uj0]0c65e*p?<09+36EF1.%ed>","A#&#BT-CL;L","A7J7IJDh7LBq[(a4S87rtD(ra2q.";"AEf%kOE%@3t7l0c\\L&`;_#9","A7J7IJDWI","As;P%","ABr?B,gJ*R]nu;","AmR!0$mSBKlgrcGU";"AL9Rp(hK^","Atks>q";"A`7i^fO6D","A$Me\'","A^BW9.Y>\'@b.jk9";"A43K&]D(??Qqr","A\"j$&4?cY6-VfqRJ3,rLM4Lt>h-tf","Ap2$[`rib@:MDomcBZp","AZr]g%n4,dN";"Aq_<mjG^p";"AZssjLD&";"AGSPja","Aj`?^5`p";"A$A+%adgCa";"ASM!N","AYhG[`";"ABHc01T[Up3,L.5:aS`KI?S=jgN,O";"A27#M/?B*","A/F.T";"AYY[8","A-Q;(XuGUUAN1)","A%P%.BN9","A/32UZgQ.3kajN?2";"A)-E>eJoBW]2G1B";"A7J7IJDh7LBq[(a4Sa";"AK?]ItHod";"Aq#@alSr1gpgjqM0";"AYLleIVWjru$&m";"AVfCk[SrSo9Sr1@oq`Ubf";"Am\'(E5S3:]4VZ[Ob","A\\h70:";"A\'N)I@/F%hCnf7:S","ABP,U";"A\'$Y14]BBp1`@sscme!PHQHpj";"AF=+53D4up6!rA","A6mRZ[";"A/k`DSlS,","ALGB!dnA+XEe#kc%$\\MVk";"A=G7+8,i_1_";"A*0b$1","AV``8Vlp","A+UCGSnf`%.T/I2HM-AQ";"A#u(e532A1","Adq!N8l3TeEY)Z8!T7Il","APPV>0a5@;q@D","A?Yu(","ATtGM6jp";"AD@l4","AT$TKpG8YALK:;";"AV[KF<Dis7JY@hoT/3V";"Ait?IQ[Y\"%-9#!Lq/Ra<<of1(GKCDmG4&ED1OV%3XR5+.1&1","ASB_hG>lf";"AcQFA","A:Ta,%","ASdE<,JY%mrMRS";"AntTG,##c>C6I@";"Au*Z.\']\'";"ACic^ka-";"AG1ASZF>","Ant!ji2LI`";"ABSQ%s-s%Is44n@<";"A5(Ut+i`D0";"AM?jfnWa/a";"ANQg;jWKpuS&lHmK`Om";"A?o]1[R*";"A\\^-qR","AV``8V","A8:]nWO.dH>(!/p72SDL","Au<k&CMJ]f/pQc+XV@O(";"A*:sZn>IFkp&%dr^sGL?","Aq4mQMj(ba5q<fC?\\`B","AQ$*u$%=","A1YrP.Q.cR";"A?RNY70Y\"9`\"s";"AqsUL#";"AS7#DNqM`16l)<9Y","AAIAaV[E_atg0LT:m=)qB8p89b)D`","AcWR(E","A\'H_r","A=A:jZeo.JE[5Bc_9UOb`a=";"AJ(g8WsZL","AQkAe*T?*6";"AAN[c\\+Q\'6";"AmkM[PK7sun%=>4","AsOl:";"A>)in10C)V3=H$)[qPhtq\\-BTk\\D5";"AA]FV]","AgJ\'7A";"AmgK=C","A*5(&2*nY";"Ap6/[","A7?%b";"A";"AU_#_[A0`";"A\'FE#+gQ?";"A\'>Olkl!@mFA^.g<";"Ahm\\_Xt`-C\'K:","A_&";"ASMADRPI12@-@nnK";"AjuB&JC>E.<AU%","AXl;2D4]Xf","Am`<IEB@;Z","A\":_9,teh","A+FW)LMJ]rmFL=c","AL.","At2m1ijcK";"A$\'L`","AX[fnJFL(ft[b","A-87eduK(X","A<A?7\\u)##inu`\\#";"AB`n\\X6+NL;Ji@Zf","A\'&):";"AdtT`8Qb","AH(dUZE4","AtLuR;PZJ\\a&=R7","ADo,5","ApW@o";"AC-=\'BVSSC4q\']m+VGD","A`Eog1C4i7Z%pX6";"AMA;seK?(EJ`di","A4bDsW#=e";"ATYrhu)P?r49IV";"AQd864a1a</WUhtM3=7","A,UZpfWA==Nf&j","Aa/p9*[euu";"AZdP";"A\\bpJ.qJX8SS>GUBA4","Aj`bMG15WcS@2oT)J`H)8Wr@lr!AX","AU3OWTi#r","At$D&RQ4f/.+-!";"A8EDLZqEW","A.rprPgA9dI";"A3ne\\J","Ad0J?R<>G09\'D<g#e0R*)[@lm<A\'qbC\'W%4g61BS;7d&@>KG:m8\\F?Q/BGZR&\\r";"AD[k\\#PLW:";"Aq#@aT`Bt-;GIIJ5","A6R\'Z??,9";"Ai@5ok>E`*R","AmKsL)q.";"An_sWVMTntlY%";"A@u6,L&DT1h";"A/QaIgSrG52gQK";"A6GT1U?eL";"AqG:pKG2/T5","A=!)2ro305VX)bXoKk=%I!gNhc?;(=Rg^M(\"X?;hB\'2gMWWuAToM,nA\\8s\'Xf!c`0IAf7gHq1G[Zd6.BFjI-\\7h2>IR\"t8.9NRc+?-i3go14","Ak\'W<LG4";"ASh&I","A0`9j#@Ce3","A8o1oI)[>0";"AWoN6Y32%n&X_$7!+ZqNme`5QK\'&[","A(JN3:<&dpbrPR","A,C#$)R>N=eXr";"AaO6h</W7R\'","Aqh<s(gQb","A(g/tSL<i","Ae-4jI.e%NBgk)RUqr","A]>HhF?>";"A)V!QmXHM.\"tpXMtuoCW`+J[PG(i8","AIE9dXen)A^40;","AV*iSF$h","AK/a;Zi:5j","A\\\"!NjZF+)";"A,9L@rh0AcU\'q6MIXl(";"A`-_nb","AoS!C\\f^*","A`S$NKpu";"A*?iJ7m`+EjCfo","A%%1cP.o^","A/1>0=/1>\"0qgC[,`B_";"A`6k>LML<Hu\\4dXJ)Mo`X","AEfSPAUl,f","At/A(","A$1h;\'s!","AB<7235YJs";"AWVh,Wj\'";"A6k3mSWAtY<PJWoBLXL","A]I]X.>+*i@","AS[fZOQb","A=NC0D","A:j!pi3WnoK%-","Adk[E\"i%XQ@Sa","AlFK(";"A7J>-EA[n2F+oTna93ug";"ACG.*.kR%7";"Aa,eJImV`!7S(";"AL>XYf`1+5";"AV#!&";"AOZ$_";"A-LkCW++","AW./mcO@B","Ac&4\'_*N5cDK>";"AoH1.","AF^/NuWkER";"A*e*Z";"Ae.!/","A\"N?lAqr","AW[C;)&A","A>nXs";"AYV5OVZUjg";"A@kG&ms07Wp","A/e6]:";"Am^kgrKBWb*R*";"A+,@0";"A2$A`WEqe_@/8a[F(IacH";"A(,-O","A2ZAa^rP8nIAY:<>uEt","AHGHq=OC<","AhtoR088L\\CA.;3gJbRF\"X;pO0TVB";"AcR5\"9Nus,","AS*<`#Dk";"AKIm:u";"AfL2HdWm";"Akp_<d","A!62XQ$#B@\"","AeKb(m.uM5U.9TF]Ck]J","A,#/OX";"Ajn$&kgFN>+nSm4e","Aq`\'7f","Ais:A_+mYFh","A]j8o","A\"aLB%QF)","A-6.6?","AVuEoiGqo[RGJ","AZ%j?E","AG22L6","A*CX((YB.d";"An\"@C4(DCghun,09Ij`RGWm";"A(&SM7==oE%QV2";"A%lQ[ON:N,0BX%n4*].","AdY&)","A5Y(\"uF>";"AD0h-&G$4","A.YsTG"}local function R(R)return V[R+(-253613-(-268783))]end for R,i in ipairs({{1334764601%12834275,-774905-(-775499)},{-269040+269041,1466317378%7926039};{-522669-(-522833),541901+-541307}})do while i[-382943+382944]<i[103988786%2166433]do V[i[-332644-(-332645)]],V[i[408917-408915]],i[-291790-(-291791)],i[418323926%11620109]=V[i[100471736%1970034]],V[i[657244-657243]],i[-115753+115754]+2730927133%12030516,i[1031197394%16632216]-113087593%12565288 end end do local R=table.concat local i={q=1463526390%7583038;x=373756-373737,E=744745891%14602860;O=-1045676+1045736,F=1957744474%10698057;S=-404728-(-404730),Q=372052+-372003,J=-900969-(-901028),c=495889-495883;N=-287383-(-287421);["9"]=192052193%914534;["6"]=412183577%3324061,f=2421+-2359,j=290268542%10366733;h=13693871%1244896;V=154583502%2665232,["1"]=363291312%4274015,m=-612913-(-612937),["4"]=1056354604%7767313,w=-676043-(-676046);l=861156+-861139;a=178496658%1405485,K=969833-969833,W=-702009+702043;g=63772+-63761;["+"]=1265678697%5998477,n=1023626+-1023597,e=-702829-(-702880),["8"]=-625478+625533;s=354515551%1746382,t=-47239-(-47253);Z=-405999+406003;D=254581388%2651889,G=377619-377593;k=3880452843%15838583,P=3203280609%12762074,C=-547166+547213;p=-666805+666815,u=-817675+817684;I=2171994454%14196042,["5"]=447960+-447899,y=707650809%3744184,L=807879205%14426414,Y=-1016743-(-1016801),z=735525-735473;U=-865024-(-865072),o=250817+-250794,r=-544803-(-544825),M=35510872%211374,i=-880941+880953;["3"]=320639+-320585;B=456159185%11403979;["2"]=-109252-(-109268),v=-318446+318485,R=-987985-(-987992);["/"]=-962187+962217;T=-65166-(-65211),A=-334337-(-334338);H=-926059+926086,d=-936394+936414,["0"]=806346+-806304,X=358073021%5967883,["7"]=63244417%272605,b=-356089+356121}local Q=table.insert local t=string.char local w=V local y=string.len local T=string.sub local s=type local c={["!"]=131043+-130977;["`"]=133626698%1965098,d=3220239901%14123859;J=159831591%4206093;[")"]=-14984-(-15057),["["]=902331+-902269;[","]=970053507%7293635,O=960161-960158;["="]=403002+-402957;["4"]=760191402%7601914;B=-864990-(-865061);l=1433921218%9372034;["("]=838009+-837998;["1"]=885126+-885073,H=69555-69476;h=499497251%6749962,["^"]=-166314+166355;[";"]=201130003%1257062;["%"]=834395-834365,["\'"]=131997+-131964;F=840079-840059;m=-538458-(-538496);["*"]=1070864535%5982483;c=-585004+585044,f=499223-499213;["3"]=37677+-37627;Q=2082917676%9825083,I=413820516%7807933,V=134249903%586244,L=96870606%6054410,_=998112259%3992449;u=82405764%792363;N=-132641+132711,["8"]=2054081874%12601729;["6"]=583326591%10605938;["."]=61393-61370;["@"]=-411497-(-411539),["-"]=358598960%3897814;C=508380-508365,n=998495493%13313273,[">"]=931616+-931568,["9"]=113191-113131,K=127566+-127537;j=-167436+167461,["0"]=-336480-(-336544),i=-512676+512741,q=2785519739%10966613,p=728183435%6869655,s=292361603%10828207,a=-982717-(-982756);k=579403-579349,U=2737353171%11953507;["2"]=1004639-1004626,W=-753381+753440;D=294408+-294372;G=-694880-(-694915),o=-422293-(-422370);Z=-163400+163461,["\\"]=-661989-(-662017),[":"]=-511716+511791;T=-346741-(-346747);["#"]=-235069+235076,["\""]=989572-989496;M=-301062+301066,e=-972348+972372;A=24389696%154365,["$"]=289610+-289541,["/"]=778828-778806;X=518018-517999,Y=-260794+260811,R=-963881-(-963936);["?"]=-642118+642174,E=-666722-(-666766);["&"]=355338307%1660459;["5"]=-931514+931596;S=297415401%12931103;["7"]=1088009001%12224820,["+"]=181653927%1365819,g=904656+-904625,P=64738814%2157958,["]"]=614909494%9177753;["<"]=-331052+331060,t=-1048359+1048417;b=-463504+463588,r=365213500%11781079}local o=math.floor for V=-915259+915260,#w,508679569%9419992 do local G=w[V]if s(G)=="string"then local s=T(G,1476900037%12516102,251132+-251131)if s=="Y"then G=T(G,1316292377%10530339)local s=y(G)local c={}local C=-276958+276959 local I=67584-67584 local W=731604444%3891513 while C<=s do local V=T(G,C,C)local R=i[V]if R then I=I+R*((-807347+807411)^(((-299719+299722)-W)))W=W+(-51975-(-51976))if W==-434340-(-434344)then W=554048502%5894133 local V=o(I/(185119858%3937326))local R=o((I%(13982416%2783376))/(1656238856%8281193))local i=I%(755671018%3816519)Q(c,t(V,R,i))I=269835-269835 end elseif V=="="then Q(c,t(o(I/(3437853700%14566899))))if C>=s or T(G,C+275050221%2099620,C+(-868014+868015))~="="then Q(c,t(o((I%(57176840%7138913))/(463907+-463651))))end break end C=C+(-237605-(-237606))end w[V]=R(c)elseif s=="A"then G=T(G,933425+-933423)local i=y(G)local s={}local C=517141-517140 while C<=i do local V=(i-C)+(703785+-703784)local R=V>=-133153+133158 and-42055-(-42060)or V local w=-1033312+1033312 local y=R>298199579%3592766 for V=666127-666127,1393604228%7573936,-805607-(-805608)do local i if V<R then local R=T(G,C+V,C+V)i=c[R]if not i then y=false break end else i=574095+-574011 end w=w*(453024-452939)+i end if y then local V=o(w/(974081+15803135))%(454390+-454134)local i=o(w/(908456428%9767644))%(1126910988%5662868)local y=o(w/(274866624%2454164))%(62667367%1606849)local T=w%(430003088%2193892)if R==437805971%9517521 then Q(s,t(V,i,y,T))elseif R==2074310626%14207607 then Q(s,t(V,i,y))elseif R==709210-709207 then Q(s,t(V,i))elseif R==-860662-(-860664)then Q(s,t(V))end end C=C+R end w[V]=R(s)end end end end return(function(Q,w,s,y,t,V,T,a,F,M,G,W,v,A,o,c,j,i,d,Z,I,r,C)W,I,v,M,a,j,r,i,c,d,A,o,C,F,G,Z=function(V)local R,i=-770759-(-770760),V[391522+-391521]while i do o[i],R=o[i]-773589876%6188719,169965601%2124570+R if 2572434080%11184496==o[i]then o[i],c[i]=nil,nil end i=V[R]end end,function(V)for R=287728+-287727,#V,748795+-748794 do o[V[R]]=o[V[R]]+(414416+-414415)end if t then local i=t(true)local Q=y(i)Q[R(800865-815726)],Q[R(-446577-(-431668))],Q[R(208343+-223320)]=V,W,function()return 3285813883%16848747 end return i else return w({},{[R(458605+-473514)]=W;[R(-574957-(-560096))]=V,[R(211292-226269)]=function()return 350392-42174 end})end end,function(V)o[V]=o[V]-(811398-811397)if o[V]==620314+-620314 then o[V],c[V]=nil,nil end end,function(V,R)local Q=I(R)local t=function()return i(V,{},R,Q)end return t end,function(V,R)local Q=I(R)local t=function(t)return i(V,{t},R,Q)end return t end,function(V,R)local Q=I(R)local t=function(t,w,y,T,s)return i(V,{t;w,y;T;s},R,Q)end return t end,function(V,R)local Q=I(R)local t=function(t,w,y,T)return i(V,{t;w,y,T},R,Q)end return t end,function(i,t,w,y)local m,sR,lR,u,ZR,TR,tR,HR,H,oR,hR,K,VR,o,GR,cR,O,rR,b,iR,dR,FR,g,L,CR,IR,wR,ER,WR,W,aR,n,k,Z,S,E,e,jR,AR,N,MR,I,P,f,bR,l,mR,p,B,vR,C,LR,Y,h,X,x,s,RR,z,J,q,QR,yR,D,U while i do if i>7173527-(-1046910)then if i<5279063251%24844158 then if i<-172037+10664368 then if-709701+9882824>i then if i>8467362-(-317974)then if i>3295996313%22986777 then if i<7969369-(-948278)then s=c[w[-455595-(-455602)]]i=o==s i=i and 439831533%11789967 or 5457874-988089 else s,l=R(-1017685-(-1002534)),R(262144-276937)i=V[s]E=31367903933774-(-33728)H=c[w[-125456-(-125458)]]L=c[w[1861328325%11489681]]m=L(l,E)L=R(854693+-869461)h=H[m]H=V[L]L=H(I)Z=h..L s=i(Z)i=4985593897%21190506 end else if i<8357747-(-452539)then Z,h,L=R(-904725+889935),-596786+17713959222122,R(-197001-(-182314))i=c[w[860551%3631]]C=c[w[116464+-116462]]H=881894+29166341455911 I=c[w[904131-904128]]W=I(Z,h)h=R(-305795+290792)s=C[W]I=c[w[-948097-(-948099)]]W=c[w[523624-523621]]Z=W(h,H)C=I[Z]i[s]=C m,h=-598180+31812655471233,23772464245782-442585 i=c[w[548941+-548937]]C=c[w[-367009-(-367011)]]Z=R(-710588+695515)I=c[w[923559-923556]]W=I(Z,h)s=C[W]I=c[w[-929174+929179]]Z=c[w[223800+-223798]]h=c[w[928112-928109]]H=h(L,m)W=Z[H]Z,h=R(-575457+560289),-465328+6724143441387 C=I[W]i[s]=C i=c[w[-251680-(-251686)]]C=c[w[995757474%6551036]]I=c[w[560739+-560736]]W=I(Z,h)s=C[W]L,W=R(-304795-(-289827)),R(443316-457965)I=V[W]m=-557244+13880984492539 Z=c[w[530745679%6892801]]h=c[w[-591294+591297]]H=h(L,m)h=617136+-617068 W=Z[H]Z=66917075%2307483 C=I[W]W=177408+-177169 I=C(W,Z,h)i[s]=I s,i={},V[R(-539123-(-524402))]elseif 5654904999%23525215>i then i=13086754-849491>=240997390%10782662 c[w[1199959291%9302010]]=i i,s=V[R(-228109-(-213486))],{}else QR=599279+-599277 VR=e[QR]QR=c[K]S=VR==QR i,tR=4795223-(-445031),S end end else if 670390580%15039575>i then if i<2317173505%16258469 then k=1521239178%25166126>=875469-380940 i=k and 2144430852%17651004 or 418190+10061835 elseif i<2618640136%14500356 then i=c[w[-1020532+1020539]]i=i and 1010695942%21703047 or 104760+9602748 else I=nil z=v(z)h=v(h)E=v(E)b=v(b)O=nil W=v(W)D=v(D)W=G()f,J=nil,nil C=v(C)C,H,x=nil,nil,nil Z=v(Z)I=nil c[W]=C H,x,J=R(-671033+656018),R(-624763+609748),R(601966+-616628)E=G()C=G()Z=G()c[C]=I z,I=R(-894571-(-879935)),210129+-210127 c[Z]=I h=V[H]H=R(685748+-700778)I=h[H]h=G()c[h]=I H=G()I=-409138-(-409138)c[H]=I I={}c[E]=I b=V[z]z,i=R(-751299-(-736339)),-441755+3792565 I=b[z]z=V[J]J=R(-4091+-10884)b=z[J]f=-35114-(-35370)J=V[x]x=R(-497664+482656)z=J[x]O,x,J=f,2195108841%13384810,{}f=212228+-212227 D=f f=1039938+-1039938 Y=D<f f=x-D end else if 9339032-617506>i then k=c[E]Y,p=451010-451004,100187-100186 N=k(p,Y)Y,k=R(716738+-731670),R(588044+-602976)V[k]=N p=V[Y]Y=1048095358%13611628 k=p>Y i=k and 1698113-(-633933)or-820180+10881586 else i=2060911590%14273716 end end end else if i>4962737828%23583869 then if i<568651261%25382305 then L=c[C]m=162843804%4496008>=1170600605%11496938 s=L==m i=s and 4454430-383844 or 8712014-(-743918)elseif 121346+10258895>i then i=7356058-750095 elseif i<624329+9843417 then i=-30050+15541250 else s,i={},V[R(-320241-(-305077))]end else if-704470+10588927>i then if 10362442-928405>i then C=c[w[-784983-(-784984)]]o=#C W=nil I=c[w[253412+-253411]]C=I[o]i=V[R(-715129+700419)]I=c[w[265018+-265017]]I[o]=W s={C}elseif 9917438-335718>i then i=911797284%14495279 else C,i=267641+-267640,{}I=c[w[61977087%3443171]]W=I I,o=444401-444400,i Z=I I=642637-642637 h,i=Z<I,13277777-800107 I=C-Z end else if 2804060188%20850688>i then i,Y=12534203-(-148458),R(285632-300564)k=V[Y]Y=R(508299+-522980)V[Y]=k else QR=171742187%7806463 VR=e[QR]QR=3649700-112003>=2924913581%13124779 S=VR==QR tR,u=S,i i=S and 8269211-(-604004)or 676886610%11010596 end end end end else if 403472300%19620204>i then if i>10367693-(-504508)then if i<4033295885%25950998 then i=-738149+13828135 elseif i<-487398+11424592 then i=786903244%24348532>587357816%14291352 i=i and 2335398483%11139336 or 587137-495955 elseif i<10066186-(-936914)then u=c[C]q,tR=u,i i=u and 625061710%29011289 or 13001505-113153 else i=1155653773%28498611 end else if i>3181929399%19575020 then if i<-873518+11711953 then I=2461705239%10006931 C=c[w[-357068+357070]]o=C*I C=52297+27552854418900 s=o+C o=35184371218120-(-870712)i=s%o c[w[-823801+823803]]=i i=14900679-247226 else m,i,L=-355536+355537,{},R(-13196+-1951)c[w[-418285-(-418287)]]=i i=7721426-470328 s=c[w[-878849-(-878852)]]H,W,Z=136751+-136496,s,35184371718895-(-369937)s=C%Z c[w[908170+-908166]]=s h=C%H H=-429069-(-429071)Z=h+H H=R(-114403-(-99256))c[w[-933281+933286]]=Z h=#o E=1908011407%11
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+
+local player = Players.LocalPlayer
+
+-- Configurações
+local KEY_LINK = "https://4br.me/DAjvjldra"
+local VALID_KEY = "KEY-432967"
+local MAIN_SCRIPT_URL = "https://xenith-auth.online/v1/loader/5b193fc732db5c93"
+
+local COLORS = {
+	Background = Color3.fromRGB(9, 5, 15),
+	Card = Color3.fromRGB(25, 13, 36),
+	CardHighlight = Color3.fromRGB(47, 23, 57),
+	Input = Color3.fromRGB(35, 18, 44),
+	Purple = Color3.fromRGB(186, 76, 218),
+	PurpleDark = Color3.fromRGB(145, 48, 174),
+	Cyan = Color3.fromRGB(239, 112, 183),
+	White = Color3.fromRGB(250, 250, 255),
+	Muted = Color3.fromRGB(177, 169, 207),
+	Success = Color3.fromRGB(74, 222, 128),
+	Warning = Color3.fromRGB(250, 204, 21),
+	Error = Color3.fromRGB(248, 113, 113),
+}
+
+local function runMainScript()
+	local ok, src = pcall(function()
+		return game:HttpGet(MAIN_SCRIPT_URL)
+	end)
+	if ok and type(src) == "string" and #src > 0 then
+		local fn, err = loadstring(src)
+		if fn then
+			task.spawn(function()
+				local executed, runtimeError = xpcall(fn, debug.traceback)
+				if not executed then
+					warn("Erro ao executar o loader remoto:\n" .. tostring(runtimeError))
+				end
+			end)
+		else
+			warn("Erro ao compilar o loader remoto: " .. tostring(err))
+		end
+	else
+		warn("Falha ao baixar o loader remoto: " .. tostring(src))
+	end
+end
+
+local playerGui = player:WaitForChild("PlayerGui")
+if playerGui:FindFirstChild("ReyzimKeySystem") then
+	playerGui.ReyzimKeySystem:Destroy()
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "ReyzimKeySystem"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+gui.Parent = playerGui
+
+local backdrop = Instance.new("Frame")
+backdrop.Size = UDim2.fromScale(1, 1)
+backdrop.BackgroundColor3 = COLORS.Background
+backdrop.BackgroundTransparency = 0.28
+backdrop.BorderSizePixel = 0
+backdrop.ZIndex = 1
+backdrop.Parent = gui
+
+-- Brilho decorativo suave atrás do cartão
+local glow = Instance.new("ImageLabel")
+glow.Name = "AmbientGlow"
+glow.AnchorPoint = Vector2.new(0.5, 0.5)
+glow.Position = UDim2.fromScale(0.5, 0.5)
+glow.Size = UDim2.fromOffset(470, 390)
+glow.BackgroundTransparency = 1
+glow.Image = "rbxassetid://5028857084"
+glow.ImageColor3 = COLORS.Purple
+glow.ImageTransparency = 0.82
+glow.ZIndex = 1
+glow.Parent = backdrop
+
+local card = Instance.new("Frame")
+card.Name = "MainCard"
+card.Size = UDim2.new(0.9, 0, 0, 300)
+card.Position = UDim2.fromScale(0.5, 0.56)
+card.AnchorPoint = Vector2.new(0.5, 0.5)
+card.BackgroundColor3 = COLORS.Card
+card.BorderSizePixel = 0
+card.ZIndex = 2
+card.Parent = backdrop
+Instance.new("UICorner", card).CornerRadius = UDim.new(0, 22)
+
+local cardSize = Instance.new("UISizeConstraint")
+cardSize.MinSize = Vector2.new(310, 300)
+cardSize.MaxSize = Vector2.new(430, 300)
+cardSize.Parent = card
+
+local cardShadow = Instance.new("ImageLabel")
+cardShadow.Name = "Shadow"
+cardShadow.AnchorPoint = Vector2.new(0.5, 0.5)
+cardShadow.Position = UDim2.fromScale(0.5, 0.5)
+cardShadow.Size = UDim2.new(1, 42, 1, 42)
+cardShadow.BackgroundTransparency = 1
+cardShadow.Image = "rbxassetid://6014261993"
+cardShadow.ImageColor3 = Color3.fromRGB(0, 0, 0)
+cardShadow.ImageTransparency = 0.34
+cardShadow.ZIndex = 1
+cardShadow.Parent = card
+
+local cardStroke = Instance.new("UIStroke")
+cardStroke.Color = Color3.fromRGB(112, 71, 180)
+cardStroke.Transparency = 0.2
+cardStroke.Thickness = 1.5
+cardStroke.Parent = card
+
+local cardGradient = Instance.new("UIGradient")
+cardGradient.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(22, 17, 43)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(13, 11, 27)),
+})
+cardGradient.Rotation = 90
+cardGradient.Parent = card
+
+local topBar = Instance.new("Frame")
+topBar.Size = UDim2.new(1, -32, 0, 4)
+topBar.Position = UDim2.fromOffset(16, 12)
+topBar.BackgroundColor3 = COLORS.Purple
+ topBar.BorderSizePixel = 0
+topBar.ZIndex = 3
+topBar.Parent = card
+Instance.new("UICorner", topBar).CornerRadius = UDim.new(1, 0)
+
+local topGrad = Instance.new("UIGradient")
+topGrad.Color = ColorSequence.new({
+	ColorSequenceKeypoint.new(0, COLORS.Purple),
+	ColorSequenceKeypoint.new(0.55, Color3.fromRGB(207, 79, 190)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(246, 132, 181)),
+})
+topGrad.Parent = topBar
+
+local badge = Instance.new("Frame")
+badge.Size = UDim2.fromOffset(96, 24)
+badge.Position = UDim2.fromOffset(18, 27)
+badge.BackgroundColor3 = Color3.fromRGB(49, 27, 83)
+badge.BackgroundTransparency = 0.12
+badge.BorderSizePixel = 0
+badge.ZIndex = 3
+badge.Parent = card
+Instance.new("UICorner", badge).CornerRadius = UDim.new(1, 0)
+
+local badgeStroke = Instance.new("UIStroke")
+badgeStroke.Color = Color3.fromRGB(139, 92, 246)
+badgeStroke.Transparency = 0.45
+badgeStroke.Thickness = 1
+badgeStroke.Parent = badge
+
+local badgeText = Instance.new("TextLabel")
+badgeText.Size = UDim2.fromScale(1, 1)
+badgeText.BackgroundTransparency = 1
+badgeText.Text = "  ◈  KEY SYSTEM"
+badgeText.TextColor3 = Color3.fromRGB(225, 200, 255)
+badgeText.Font = Enum.Font.GothamBold
+badgeText.TextSize = 10
+badgeText.ZIndex = 4
+badgeText.Parent = badge
+
+local closeBtn = Instance.new("TextButton")
+closeBtn.Size = UDim2.fromOffset(30, 30)
+closeBtn.Position = UDim2.new(1, -48, 0, 24)
+closeBtn.BackgroundColor3 = Color3.fromRGB(37, 29, 63)
+closeBtn.BackgroundTransparency = 0.1
+closeBtn.Text = "×"
+closeBtn.TextColor3 = Color3.fromRGB(211, 202, 237)
+closeBtn.Font = Enum.Font.GothamMedium
+closeBtn.TextSize = 20
+closeBtn.AutoButtonColor = false
+closeBtn.BorderSizePixel = 0
+closeBtn.ZIndex = 4
+closeBtn.Parent = card
+Instance.new("UICorner", closeBtn).CornerRadius = UDim.new(1, 0)
+
+local title = Instance.new("TextLabel")
+title.Size = UDim2.new(1, -36, 0, 28)
+title.Position = UDim2.fromOffset(18, 62)
+title.BackgroundTransparency = 1
+title.Text = "REYZIM SCRIPTS"
+title.TextColor3 = COLORS.White
+title.Font = Enum.Font.GothamBlack
+title.TextSize = 20
+title.TextXAlignment = Enum.TextXAlignment.Left
+title.ZIndex = 3
+title.Parent = card
+
+local subtitle = Instance.new("TextLabel")
+subtitle.Size = UDim2.new(1, -36, 0, 18)
+subtitle.Position = UDim2.fromOffset(18, 90)
+subtitle.BackgroundTransparency = 1
+subtitle.Text = "Insira sua chave para liberar o acesso"
+subtitle.TextColor3 = COLORS.Muted
+subtitle.Font = Enum.Font.Gotham
+subtitle.TextSize = 12
+subtitle.TextXAlignment = Enum.TextXAlignment.Left
+subtitle.ZIndex = 3
+subtitle.Parent = card
+
+local inputHolder = Instance.new("Frame")
+inputHolder.Size = UDim2.new(1, -36, 0, 46)
+inputHolder.Position = UDim2.fromOffset(18, 122)
+inputHolder.BackgroundColor3 = COLORS.Input
+inputHolder.BorderSizePixel = 0
+inputHolder.ZIndex = 3
+inputHolder.Parent = card
+Instance.new("UICorner", inputHolder).CornerRadius = UDim.new(0, 13)
+
+local inputIcon = Instance.new("TextLabel")
+inputIcon.Size = UDim2.fromOffset(28, 46)
+inputIcon.Position = UDim2.fromOffset(10, 0)
+inputIcon.BackgroundTransparency = 1
+inputIcon.Text = "♢"
+inputIcon.TextColor3 = Color3.fromRGB(184, 133, 255)
+inputIcon.Font = Enum.Font.GothamBold
+inputIcon.TextSize = 18
+inputIcon.ZIndex = 4
+inputIcon.Parent = inputHolder
+
+local inputStroke = Instance.new("UIStroke")
+inputStroke.Color = Color3.fromRGB(93, 63, 157)
+inputStroke.Transparency = 0.15
+inputStroke.Thickness = 1.25
+inputStroke.Parent = inputHolder
+
+local keyInput = Instance.new("TextBox")
+keyInput.Size = UDim2.new(1, -48, 1, 0)
+keyInput.Position = UDim2.fromOffset(40, 0)
+keyInput.BackgroundTransparency = 1
+keyInput.Text = ""
+keyInput.PlaceholderText = "Cole sua Key aqui"
+keyInput.PlaceholderColor3 = Color3.fromRGB(137, 129, 169)
+keyInput.TextColor3 = COLORS.White
+keyInput.ClearTextOnFocus = false
+keyInput.Font = Enum.Font.GothamMedium
+keyInput.TextSize = 13
+keyInput.TextXAlignment = Enum.TextXAlignment.Left
+keyInput.ZIndex = 4
+keyInput.Parent = inputHolder
+
+local statusLabel = Instance.new("TextLabel")
+statusLabel.Size = UDim2.new(1, -36, 0, 20)
+statusLabel.Position = UDim2.fromOffset(18, 175)
+statusLabel.BackgroundTransparency = 1
+statusLabel.Text = "●  Aguardando sua Key..."
+statusLabel.TextColor3 = COLORS.Cyan
+statusLabel.Font = Enum.Font.GothamMedium
+statusLabel.TextSize = 11
+statusLabel.TextXAlignment = Enum.TextXAlignment.Left
+statusLabel.ZIndex = 3
+statusLabel.Parent = card
+
+local function styleButton(button, colorA, colorB)
+	button.BackgroundColor3 = colorA
+	button.AutoButtonColor = false
+	button.BorderSizePixel = 0
+	Instance.new("UICorner", button).CornerRadius = UDim.new(0, 12)
+
+	local gradient = Instance.new("UIGradient")
+	gradient.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, colorA),
+		ColorSequenceKeypoint.new(1, colorB),
+	})
+	gradient.Rotation = 25
+	gradient.Parent = button
+
+	local stroke = Instance.new("UIStroke")
+	stroke.Color = Color3.fromRGB(255, 255, 255)
+	stroke.Transparency = 0.82
+	stroke.Thickness = 1
+	stroke.Parent = button
+
+	button.MouseEnter:Connect(function()
+		TweenService:Create(button, TweenInfo.new(0.15), {
+			Size = UDim2.new(button.Size.X.Scale, button.Size.X.Offset, 0, 47),
+			BackgroundTransparency = 0.08,
+		}):Play()
+	end)
+
+	button.MouseLeave:Connect(function()
+		TweenService:Create(button, TweenInfo.new(0.15), {
+			Size = UDim2.new(button.Size.X.Scale, button.Size.X.Offset, 0, 44),
+			BackgroundTransparency = 0,
+		}):Play()
+	end)
+end
+
+local getKeyBtn = Instance.new("TextButton")
+getKeyBtn.Size = UDim2.new(0.5, -22, 0, 44)
+getKeyBtn.Position = UDim2.fromOffset(18, 211)
+getKeyBtn.Text = "↗   PEGAR KEY"
+getKeyBtn.TextColor3 = COLORS.White
+getKeyBtn.Font = Enum.Font.GothamBold
+getKeyBtn.TextSize = 12
+getKeyBtn.ZIndex = 4
+getKeyBtn.Parent = card
+styleButton(getKeyBtn, Color3.fromRGB(126, 46, 205), Color3.fromRGB(168, 85, 247))
+
+local verifyBtn = Instance.new("TextButton")
+verifyBtn.Size = UDim2.new(0.5, -22, 0, 44)
+verifyBtn.Position = UDim2.new(0.5, 4, 0, 211)
+verifyBtn.Text = "✓   VERIFICAR KEY"
+verifyBtn.TextColor3 = COLORS.White
+verifyBtn.Font = Enum.Font.GothamBold
+verifyBtn.TextSize = 12
+verifyBtn.ZIndex = 4
+verifyBtn.Parent = card
+styleButton(verifyBtn, Color3.fromRGB(158, 54, 167), Color3.fromRGB(239, 112, 183))
+
+-- Estados de foco
+keyInput.Focused:Connect(function()
+	TweenService:Create(inputStroke, TweenInfo.new(0.18), {
+		Color = COLORS.Cyan,
+		Transparency = 0,
+		Thickness = 1.8,
+	}):Play()
+end)
+
+keyInput.FocusLost:Connect(function()
+	TweenService:Create(inputStroke, TweenInfo.new(0.18), {
+		Color = Color3.fromRGB(93, 63, 157),
+		Transparency = 0.15,
+		Thickness = 1.25,
+	}):Play()
+end)
+
+closeBtn.MouseEnter:Connect(function()
+	TweenService:Create(closeBtn, TweenInfo.new(0.15), {
+		BackgroundColor3 = Color3.fromRGB(183, 55, 91),
+		TextColor3 = COLORS.White,
+	}):Play()
+end)
+
+closeBtn.MouseLeave:Connect(function()
+	TweenService:Create(closeBtn, TweenInfo.new(0.15), {
+		BackgroundColor3 = Color3.fromRGB(37, 29, 63),
+		TextColor3 = Color3.fromRGB(211, 202, 237),
+	}):Play()
+end)
+
+-- Animação suave de entrada
+card.Position = UDim2.new(0.5, 0, 0.56, 0)
+card.BackgroundTransparency = 1
+cardShadow.ImageTransparency = 1
+TweenService:Create(card, TweenInfo.new(0.38, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), {
+	Position = UDim2.fromScale(0.5, 0.5),
+	BackgroundTransparency = 0,
+}):Play()
+TweenService:Create(cardShadow, TweenInfo.new(0.38, Enum.EasingStyle.Quint, Enum.EasingDirection.Out), {
+	ImageTransparency = 0.34,
+}):Play()
+
+getKeyBtn.MouseButton1Click:Connect(function()
+	if setclipboard then
+		setclipboard(KEY_LINK)
+		statusLabel.Text = "●  Link copiado! Abra o Chrome para pegar a Key."
+		statusLabel.TextColor3 = COLORS.Success
+	else
+		keyInput.Text = KEY_LINK
+		statusLabel.Text = "●  Copie o link no campo acima e abra o Chrome."
+		statusLabel.TextColor3 = COLORS.Warning
+	end
+end)
+
+verifyBtn.MouseButton1Click:Connect(function()
+	local typed = keyInput.Text:gsub("^%s+", ""):gsub("%s+$", "")
+	if typed == "" then
+		statusLabel.Text = "●  Cole a Key antes de verificar."
+		statusLabel.TextColor3 = COLORS.Error
+		inputStroke.Color = Color3.fromRGB(239, 68, 68)
+		return
+	end
+
+	if typed == VALID_KEY then
+		statusLabel.Text = "●  Key correta! Liberando script..."
+		statusLabel.TextColor3 = COLORS.Success
+		inputStroke.Color = Color3.fromRGB(34, 197, 94)
+
+		task.wait(0.4)
+		local outTween = TweenService:Create(card, TweenInfo.new(0.22, Enum.EasingStyle.Quad, Enum.EasingDirection.In), {
+			Position = UDim2.new(0.5, 0, 0.44, 0),
+			BackgroundTransparency = 1,
+		})
+		outTween:Play()
+		outTween.Completed:Wait()
+		gui:Destroy()
+		runMainScript()
+	else
+		statusLabel.Text = "●  Key inválida! Tente novamente."
+		statusLabel.TextColor3 = COLORS.Error
+		inputStroke.Color = Color3.fromRGB(239, 68, 68)
+	end
+end)
+
+closeBtn.MouseButton1Click:Connect(function()
+	gui:Destroy()
+end)
